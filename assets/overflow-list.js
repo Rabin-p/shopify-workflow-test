@@ -275,9 +275,9 @@ export class OverflowList extends DeclarativeShadowElement {
     }
 
     /** @type {Element[]} */
-    let visibleElements = [];
+    const visibleElements = [];
     /** @type {Element[]} */
-    let overflowingElements = [];
+    const overflowingElements = [];
     let placeholderWidth = 0;
     let hasOverflow = false;
 

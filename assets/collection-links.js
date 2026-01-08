@@ -154,8 +154,8 @@ class CollectionLinks extends Component {
     if (!selectedImage) return;
 
     // Cache image dimensions to avoid repeated layout reads
-    let cachedImageHeight = selectedImage.offsetHeight;
-    let cachedImageWidth = selectedImage.offsetWidth;
+    const cachedImageHeight = selectedImage.offsetHeight;
+    const cachedImageWidth = selectedImage.offsetWidth;
 
     /** @type {number | null} */
     let rafId = null;

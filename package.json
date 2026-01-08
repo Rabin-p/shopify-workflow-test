@@ -27,6 +27,8 @@
     "lint:fix": "eslint assets/ --fix",
     "lint:liquid": "shopify theme check",
     "lint:liquid:fix": "shopify theme check --auto-correct",
-    "lint:all": "pnpm run lint && pnpm run lint:liquid"
+    "lint:all": "pnpm run lint && pnpm run lint:liquid",
+    "lint:new": "git diff --name-only --diff-filter=AM | grep '^assets/.*\\.js$' | xargs -r eslint",
+    "lint:new:fix": "git diff --name-only --diff-filter=AM | grep '^assets/.*\\.js$' | xargs -r eslint --fix"
   }
 }

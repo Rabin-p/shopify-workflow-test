@@ -121,7 +121,7 @@ export class AddToCartComponent extends Component {
 
     const flyToCartElement = /** @type {FlyToCart} */ (document.createElement('fly-to-cart'));
 
-    let flyToCartClass = addToCartButton.classList.contains('quick-add__button')
+    const flyToCartClass = addToCartButton.classList.contains('quick-add__button')
       ? 'fly-to-cart--quick'
       : 'fly-to-cart--main';
 
@@ -373,7 +373,7 @@ class ProductFormComponent extends Component {
     const formData = new FormData(form);
 
     const cartItemsComponents = document.querySelectorAll('cart-items-component');
-    let cartItemComponentsSectionIds = [];
+    const cartItemComponentsSectionIds = [];
     cartItemsComponents.forEach((item) => {
       if (item instanceof HTMLElement && item.dataset.sectionId) {
         cartItemComponentsSectionIds.push(item.dataset.sectionId);

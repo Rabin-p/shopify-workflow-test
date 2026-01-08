@@ -518,7 +518,7 @@ export class LayeredSlideshowComponent extends Component {
 
     if (isAuto) {
       // Auto mode: fit to content height
-      let minHeightTemp = Math.max(contentHeight, 150);
+      const minHeightTemp = Math.max(contentHeight, 150);
       container.style.height = `${minHeightTemp}px`;
       this.style.minHeight = `${minHeightTemp}px`;
     } else {

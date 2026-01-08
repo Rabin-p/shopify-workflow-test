@@ -255,7 +255,7 @@ class GiftCardRecipientForm extends Component {
     }
 
     // Add control field when sending to recipient
-    let controlFlag = this.querySelector(
+    const controlFlag = this.querySelector(
       'input[name="properties[__shopify_send_gift_card_to_recipient]"]'
     );
     if (!controlFlag) {

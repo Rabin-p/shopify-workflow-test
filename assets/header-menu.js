@@ -94,7 +94,7 @@ class HeaderMenu extends Component {
 
     if (!(event.target instanceof Element)) return;
 
-    let item = findMenuItem(event.target);
+    const item = findMenuItem(event.target);
 
     if (!item || item == this.#state.activeItem) return;
 
