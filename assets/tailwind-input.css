@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+@source "../layout/*.liquid";
+@source "../sections/*.liquid";
+@source "../snippets/*.liquid";
+@source "../blocks/*.liquid";
+@source "../templates/**/*.liquid";
+@source "../templates/customers/*.liquid";
